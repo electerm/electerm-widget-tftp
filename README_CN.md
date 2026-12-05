@@ -1,6 +1,6 @@
 # Local TFTP Server —— electerm 小组件
 
-[English](README.md) | 中文
+[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
 
 把本地目录用 TFTP 分享出去，给那些只会说 TFTP 的设备用：路由器、交换机拉固件，PXE 启动，
 `curl -T` 把配置推回来。`type: "instance"`，契约和内置组件一致：

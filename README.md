@@ -1,6 +1,6 @@
 # Local TFTP Server — an electerm widget
 
-English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
+English | [中文](README_CN.md)
 
 Serve a folder over TFTP for the gear that has no better protocol: routers and
 switches pulling firmware, PXE booting machines, a config pushed back with
